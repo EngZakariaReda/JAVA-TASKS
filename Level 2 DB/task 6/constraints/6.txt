@@ -1,0 +1,23 @@
+-- Enable the FOREIGN KEY constraint fk_customer_order on the Orders table.
+
+ALTER TABLE Orders ENABLE CONSTRAINT fk_customer_order;
+
+-- Re-enable all constraints on the Products table after a data load.
+
+ALTER TABLE Products ENABLE CONSTRAINT products_pk;
+
+ALTER TABLE Products ENABLE CONSTRAINT products_name_unique;
+
+ALTER TABLE Products ENABLE CONSTRAINT products_price_check;
+
+-- Write SQL to enable a CHECK constraint on salary in the Staff table.
+
+ALTER TABLE Staff ENABLE CONSTRAINT check_salary;
+
+-- Enable the PRIMARY KEY constraint on Departments(dept_id) after it was disabled.
+
+ALTER TABLE Departments ENABLE CONSTRAINT departments_pk;
+
+-- How do you enable a constraint only if it's currently disabled?
+
+ALTER TABLE Products ENABLE CONSTRAINT constraint_name_that_disabled;

@@ -1,0 +1,34 @@
+-- Rename a CHECK constraint named chk_age to check_min_age on the Students table.
+
+ALTER TABLE Students RENAME CONSTRAINT check_age TO check_min_age;
+
+-- Rename a FOREIGN KEY constraint fk_emp_dept to fk_employee_department on the Employees table.
+
+ALTER TABLE Employees RENAME CONSTRAINT fk_emp_dept TO fk_employee_department;
+
+-- Rename the PRIMARY KEY constraint on the Users table to pk_users_id.
+
+ALTER TABLE Users RENAME CONSTRAINT pk_id TO pk_users_id;
+
+-- Write SQL to rename the UNIQUE constraint on the username column to uk_user_name.
+
+ALTER TABLE Users RENAME CONSTRAINT unique_username TO uk_user_name;
+
+-- Provide the syntax to rename a constraint in SQL Server vs PostgreSQL.
+
+A. Oracle
+
+ALTER TABLE table_name
+RENAME CONSTRAINT old_name TO new_name;
+
+B. SQL Server
+
+EXEC sp_rename
+    'table_name.old_constraint_name',
+    'new_constraint_name',
+    'OBJECT';
+
+C. PostgreSQL
+
+ALTER TABLE table_name
+RENAME CONSTRAINT old_name TO new_name;

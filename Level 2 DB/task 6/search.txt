@@ -1,0 +1,14 @@
+he main difference between DROP CONSTRAINT and DISABLE CONSTRAINT is:
+
+----------- DROP completely removes the constraint.
+
+- The constraint is completely removed.
+- Oracle no longer enforces the rule.
+- You cannot enable it again because it no longer exists.
+- If you need the rule later, you must create it again.
+
+----------- DISABLE keeps the constraint definition but temporarily stops enforcing its rule.
+
+- The constraint still exists in the database.
+- Oracle stops enforcing the age rule.
+- You can enable the constraint again later.

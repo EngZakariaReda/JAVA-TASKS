@@ -1,0 +1,19 @@
+-- Drop a CHECK constraint named chk_salary from the Employees table.
+
+ALTER TABLE EmployeesDROP CONSTRAINT check_salary;
+
+-- Remove the UNIQUE constraint on email from the Users table.
+
+ALTER TABLE Users DROP CONSTRAINT users_email_unique;
+
+-- Drop the PRIMARY KEY from the Products table.
+
+ALTER TABLE Products DROP CONSTRAINT products_pk;
+
+-- Drop a FOREIGN KEY constraint named fk_order_customer from the Orders table.
+
+ALTER TABLE Orders DROP CONSTRAINT fk_order_customer;
+
+-- Write SQL to remove a NOT NULL constraint from the phone column in the Contacts table.
+
+ALTER TABLE Contacts MODIFY phone NULL;

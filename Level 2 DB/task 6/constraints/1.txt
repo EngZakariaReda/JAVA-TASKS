@@ -1,0 +1,27 @@
+-- Create a table Employees with a CHECK constraint that ensures age is greater than or equal to 18.
+
+CREATE TABLE Employees_task(
+	name varchar(20),
+	salary NUMBER ,
+	age NUMBER ,
+	
+	CONSTRAINT check_age CHECK (age >= 18)
+);
+
+-- Write a SQL query to enforce that salary in a Staff table must be between 3000 and 10000.
+
+ALTER TABLE Employees_task ADD CONSTRAINT check_salary CHECK (salary >= 3000 AND salary <= 10000);
+
+-- Add a CHECK constraint to an existing table Products that ensures price is greater than 0.
+
+ALTER TABLE product ADD CONSTRAINT check_price CHECK (price > 0);
+
+-- Create a table Students where the grade column only allows values from A to F using a CHECK constraint.
+
+CREATE TABLE Students (
+    id NUMBER,
+    name VARCHAR2(100),
+    grade CHAR(1),
+
+    CONSTRAINT check_grade CHECK (grade IN ('A', 'B', 'C', 'D', 'E', 'F'))
+);

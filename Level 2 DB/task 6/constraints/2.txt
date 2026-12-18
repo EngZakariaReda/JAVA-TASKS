@@ -1,0 +1,19 @@
+-- Add a NOT NULL constraint to the email column in the Customers table.
+
+ALTER TABLE Customers MODIFY email NOT NULL;
+
+-- Add a UNIQUE constraint to the username column in the Users table.
+
+ALTER TABLE Users ADD CONSTRAINT users_username UNIQUE (username);
+
+-- Add a FOREIGN KEY constraint on Orders.customer_id referencing Customers(id).
+
+ALTER TABLE Orders ADD CONSTRAINT orders_customer_fk FOREIGN KEY (customer_id) REFERENCES Customers(id);
+
+-- Use ALTER TABLE to add a CHECK constraint to the Accounts table to ensure balance >= 0.
+
+ALTER TABLE Accounts ADD CONSTRAINT check_balance CHECK (balance >= 0);
+
+-- Add a PRIMARY KEY constraint to the Departments table on the dept_id column.
+
+ALTER TABLE Departments ADD CONSTRAINT departments_pk PRIMARY KEY (dept_id);

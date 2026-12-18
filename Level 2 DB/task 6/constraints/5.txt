@@ -1,0 +1,33 @@
+-- Disable a FOREIGN KEY constraint named fk_customer_order on the Orders table.
+
+ALTER TABLE Orders DISABLE CONSTRAINT fk_customer_order;
+
+-- Temporarily disable all constraints on the Products table.
+
+ALTER TABLE Products DISABLE CONSTRAINT products_pk;
+
+ALTER TABLE Products DISABLE CONSTRAINT products_price_check;
+
+ALTER TABLE Products DISABLE CONSTRAINT products_name_unique;
+
+-- Write SQL to disable the CHECK constraint on the Accounts.balance column.
+
+ALTER TABLE Accounts DISABLE CONSTRAINT check_balance;
+
+-- Disable the PRIMARY KEY constraint on Departments(dept_id).
+
+ALTER TABLE Departments DISABLE CONSTRAINT departments_pk;
+
+-- How would you disable all constraints on a table before bulk inserting data?
+
+ALTER TABLE Products
+DISABLE CONSTRAINT products_pk;
+
+ALTER TABLE Products
+DISABLE CONSTRAINT products_name_unique;
+
+ALTER TABLE Products
+DISABLE CONSTRAINT products_price_check;
+
+
+** When enabling constraints, Oracle normally validates existing data. If imported records violate a constraint, enabling it will fail
